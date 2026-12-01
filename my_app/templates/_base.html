@@ -12,7 +12,13 @@
 <body>
    <h2>My App!</h2>
    {% if current_user.is_authenticated %}
-   <p>Hola {{ current_user.email }}! [<a href="/logout">Sortir</a>]</p>
+   <p>
+      Hola {{ current_user.email }}!
+      {% if current_user.is_editor %}
+      [<a href="/admin">Zona Admin</a>]
+      {% endif %}
+      [<a href="/logout">Sortir</a>]
+   </p>
    {% else %}
    <p>Benvinguda persona anònima!</p>
    {% endif %}
