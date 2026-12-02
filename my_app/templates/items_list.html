@@ -33,8 +33,8 @@
 		<tr>
 			<td><a href="/items/read/{{ item.id }}">{{ item.id }}</a></td>
 			<td><a href="/items/read/{{ item.id }}">{{ item.nom }}</a></td>
-			<td><a href="/items/read/{{ item.id }}">{{ item.unitats }}</a></td>
-			<td><a href="/items/read/{{ item.id }}">{{ store.nom }}</a></td>
+			<td>{{ item.unitats }}</td>
+			<td>{{ store.nom }}</td>
 		</tr>
 		{% endfor %}
 	</table>
